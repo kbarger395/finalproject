@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Home</title>
+        <meta charset="utf-8"/>
+        <meta name="description" content="This is the home page for my Italy vacation site."/>
+        <link href="styles.css" rel="stylesheet" type="text/css">
+    </head>
+
+    <body>
+        <div class="pagebox">
+            <header>
+                <h1 style="text-align: center;">Welcome to Italy</h1>
+            </header>
+
+            <nav>
+                <div class="topnav">
+                    <a class="current" href="index.html">Home</a>
+                    <a href="attractions.html">Attractions</a>
+                    <a href="hotels.html">Hotels</a>
+                    <a href="map.html">Map</a>
+                    <a href="about.html">About</a>
+                </div>    
+            </nav>
+
+            <section id="slideshow">
+                <div class="slideshow-container">
+                
+                <div class="mySlides fade">
+                    <div class="numbertext">1/9</div>
+                    <img src="photos/1.jpg" style="width:100%">
+                </div>
+
+                <div class="mySlides fade">
+                    <div class="numbertext">2/9</div>
+                    <img src="photos/2.jpg" style="width:100%">
+                </div>
+
+                <div class="mySlides fade">
+                    <div class="numbertext">3/9</div>
+                    <img src="photos/3.jpg" style="width:100%">
+                </div>
+
+                <div class="mySlides fade">
+                    <div class="numbertext">4/9</div>
+                    <img src="photos/4.jpg" style="width:100%">
+                </div>
+
+                <div class="mySlides fade">
+                    <div class="numbertext">5/9</div>
+                    <img src="photos/5.jpg" style="width:100%">
+                </div>
+
+                <div class="mySlides fade">
+                    <div class="numbertext">6/9</div>
+                    <img src="photos/6.jpg" style="width:100%">
+                </div>
+
+                <div class="mySlides fade">
+                    <div class="numbertext">7/9</div>
+                    <img src="photos/7.jpg" style="width:100%">
+                </div>
+
+                <div class="mySlides fade">
+                    <div class="numbertext">8/9</div>
+                    <img src="photos/8.jpg" style="width:100%">
+                </div>
+
+                <div class="mySlides fade">
+                    <div class="numbertext">9/9</div>
+                    <img src="photos/9.jpg" style="width:100%">
+                </div>
+                
+                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)">&#10095;</a>
+                
+                </div>
+                <br>
+
+                <div>
+                    <span class="dot" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                    <span class="dot" onclick="currentSlide(3)"></span>
+                    <span class="dot" onclick="currentSlide(4)"></span>
+                    <span class="dot" onclick="currentSlide(5)"></span>
+                    <span class="dot" onclick="currentSlide(6)"></span>
+                    <span class="dot" onclick="currentSlide(7)"></span>
+                    <span class="dot" onclick="currentSlide(8)"></span>
+                    <span class="dot" onclick="currentSlide(9)"></span>
+                </div>
+
+                <article class="home">
+                    <p>Italy, a country in Southern Europe, is renowned for its rich history, stunning landscapes, and world-famous cuisine. From the ancient ruins of Rome to the romantic canals of Venice, Italy offers a blend of culture, art, and architecture that spans centuries. Its regions boast diverse scenery, including the rolling hills of Tuscany, the dramatic cliffs of the Amalfi Coast, and the snow-capped peaks of the Alps. Italian food, from pizza and pasta to gelato, is celebrated worldwide, reflecting the country’s passion for flavor and tradition. Whether exploring historic cities or enjoying the countryside, Italy captivates visitors with its charm and beauty.</p>
+                </article>
+
+                <footer>
+                    <img src="photos/flag.png" alt="Italian Flag">
+                    <p><i>Page created by Kaileigh Barger © 2025</i></p>
+                </footer>
+        </div>
+
+            <script>
+            let slideIndex = 1;
+            showSlides(slideIndex);
+
+            function plusSlides(n){
+                showSlides(slideIndex +=n)
+            }
+
+            function currentSlide(n){
+                showSlides(slideIndex = n);
+            }
+
+            function showSlides(n) {
+                let i;
+                let slides = document.getElementsByClassName("mySlides");
+                let dots = document.getElementsByClassName("dot");
+                if (n > slides.length) {slideIndex=1}
+                if (n < 1) {slideIndex = slides.length}
+                for (i=0; i < slides.length; i++) {
+                    slides[i].style.display = "none";
+                }
+                for (i = 0;i < dots.length; i++) {
+                    dots[i].className = dots[i].className.replace("active,");
+                }
+                slides[slideIndex-1].style.display="block";
+                dots[slideIndex - 1].className += " active";
+            }
+        </script>
+    </body>
+</html>

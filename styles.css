@@ -1,0 +1,193 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.pagebox{
+    background-color: #EDE7D9;
+    width: 100%;
+    margin: auto;
+    max-width:1000px;
+    text-align: center;
+    color: #ffffff
+}
+
+header {
+    background-image: url('photos/italy banner.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 300px;
+    display: flex;
+    align-items: flex-end;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1{
+    font-size: 55px;
+    margin: 13%;
+    color: #ffffff;
+}
+
+nav{
+    background-color: #4B4237;
+    display: flex;
+    justify-content: center;
+}
+
+nav a{
+    color: #ffffff;
+    text-decoration: none;
+    padding: 20px 40px;
+    font-size: 24px;
+}
+.slideshow-container {
+  width: 500%;
+  max-width: 500px;
+  position: relative;
+  margin: 0 auto;
+  display: block;
+}
+
+.slideshow-container img {
+    width: 500%;
+    height: auto;
+}
+
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 16px;
+  margin-top: -22px;
+  color: white;
+  font-weight: bold;
+  font-size: 30px;
+  transition: 0.3s;
+  user-select: none;
+}
+
+.prev {
+  left: 0;
+}
+
+.next {
+  right: 0;
+}
+
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.3);
+  border-radius: 3px;
+}
+
+article{
+    background-color: #58A4B0;
+    width: 120%;
+    margin: auto;
+    max-width:1000px;
+    text-align: center;
+    color: #ffffff;
+    height: 115px;
+    font-size: 17px;
+}
+
+footer{
+    background-color: #EDE7D9;
+    text-align: center;
+    padding-top: 2%;
+    color:black
+}
+
+article.home{
+    background-color: #58A4B0;
+    width: 120%;
+    margin: auto;
+    max-width:1000px;
+    text-align: center;
+    color: #ffffff;
+    height: 115px;
+    font-size: 17px;
+}
+
+article.map{
+    background-color: #58A4B0;
+    width: 120%;
+    margin: auto;
+    max-width:1000px;
+    text-align: left;
+    color: #ffffff;
+    height: 1120px;
+    font-size: 17px;
+}
+
+article.map img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+article.about{
+    background-color: #58A4B0;
+    width: 120%;
+    margin: auto;
+    max-width:1000px;
+    text-align: center;
+    color: #ffffff;
+    height: 550px;
+    font-size: 17px; 
+}
+
+article.attractions{
+    background-color: #58A4B0;
+    width: 120%;
+    margin: auto;
+    max-width:1000px;
+    text-align: left;
+    color: #ffffff;
+    height: 2370px;
+    font-size: 17px; 
+}
+
+article.hotels{
+    background-color: #58A4B0;
+    width: 120%;
+    margin: auto;
+    max-width:1000px;
+    text-align: center;
+    color: #ffffff;
+    height: 1150px;
+    font-size: 17px; 
+}
+
+.table {
+    width: 800px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+.table th, .mytable td {
+    border: 2px solid #ffffff;
+    padding: 12px;
+    text-align: center;
+}
+
+.table th {
+    background-color: #A49694;
+    color: white;
+    border: 2px solid #ffffff;
+}
+
+.table tr:nth-child(even) {
+    background-color: #ffffff;
+    color: black
+}
+
+@media only screen and (max-width: 300px) {
+  .prev, .next, .text {
+    font-size: 11px;
+  }
+}
